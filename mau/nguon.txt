@@ -1,0 +1,1 @@
+bo_nao_zip=https://github.com/ductuenam/bo-nao-ai-khoi-dong/archive/refs/heads/main.zip
