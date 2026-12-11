@@ -21,3 +21,4 @@ Kỹ năng nằm trong `.claude/skills/` (bản cho Antigravity ở `.agents/ski
 | `so-thu-chi` | Nhân sự số | Ghi thu chi vào sổ, tổng hợp | "Ghi chi 150 nghìn tiền ăn trưa" |
 | `phan-bien-chien-luoc-va-diem-nghen` | Nhân sự số | Phản biện quyết định, tìm điểm nghẽn | "Có nên giảm giá 20% cuối năm không?" |
 | `kiem-tra-ket-qua` | Nhân sự số | Soát kết quả, kết luận ĐẠT hay CẦN SỬA | "Kiểm tra giúp tôi bài viết này" |
+| `dong-goi-quy-trinh` | Nhân sự số | Biến việc Anh/Chị hay làm thành quy trình viết ra giấy và kỹ năng dùng lại được; tạo trợ lý riêng | "Đóng gói việc tôi vừa làm trong cuộc trò chuyện này thành một kỹ năng" |

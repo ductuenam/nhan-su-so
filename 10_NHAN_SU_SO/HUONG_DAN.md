@@ -37,7 +37,7 @@ Những câu Anh/Chị có thể nói:
 Em ghi vào `09_CONG_VIEC_VA_LICH/` (sổ việc, lịch hẹn, nhật ký). Trước khi ghi, em đọc lại một câu để Anh/Chị xác nhận.
 Nếu máy Claude của Anh/Chị có kết nối Google Calendar, em sẽ hỏi có muốn thêm lịch để điện thoại nhắc đúng giờ không. Nếu không có, bộ não chỉ ghi sổ; Anh/Chị mở Claude và hỏi "hôm nay có việc gì" là em nhắc.
 
-## 4. Ba bài thực hành
+## 4. Bốn bài thực hành
 
 ### Bài 1. Từ nghiên cứu khách đến bài Facebook (chuỗi 3 bước)
 Điều kiện: bộ não đã có ngăn 02 (sản phẩm) và 03 (khách mục tiêu), tốt nhất có thêm ngăn 04 (giọng văn).
@@ -59,6 +59,26 @@ Nếu máy Claude của Anh/Chị có kết nối Google Calendar, em sẽ hỏi
 2. Em hỏi nốt những gì còn thiếu (ngày hiệu lực, ưu đãi nếu có), tính tiền theo bảng giá ngăn 02 và điền mẫu báo giá.
 3. Kiểm tra từng dòng giá. Giá nào không có trong bảng, em ghi "chưa có giá" chứ không tự đặt.
 4. Muốn xuất Word thì gõ: **"Xuất báo giá này ra Word"** (cần máy có Python; chưa có thì em xuất bản .html để in ra PDF).
+
+### Bài 4. Quy trình hóa việc của Anh/Chị
+Điều kiện: Anh/Chị có một việc hay làm lặp đi lặp lại (viết tin chúc mừng khách, trả lời một loại câu hỏi, làm báo cáo tuần...). Em sẽ biến nó thành một quy trình viết ra giấy và một kỹ năng để lần sau chỉ cần nói một câu.
+
+Cách 1, Anh/Chị vừa làm xong một việc ưng ý với em trong cuộc trò chuyện này. Gõ:
+
+**"Đóng gói việc tôi vừa làm trong cuộc trò chuyện này thành một kỹ năng"**
+
+Cách 2, chưa làm lần nào. Gõ:
+
+**"Tôi muốn quy trình hóa một việc tôi hay làm, em hỏi tôi từng câu"**
+
+Các bước:
+1. Em hỏi từng câu một, mỗi câu có sẵn đề xuất, Anh/Chị chỉ cần nói "ừ" hoặc sửa (việc gì, khi nào gọi, cần dữ liệu gì trong bộ não, các bước, đầu ra, điều cấm).
+2. Em đọc lại tóm tắt và hỏi "em tạo kỹ năng này nhé?". Anh/Chị đồng ý em mới tạo.
+3. Em viết quy trình ở `05_QUY_TRINH_VA_CONG_VIEC/quy-trinh/`, tạo kỹ năng, chạy thử 2 lần, nhờ trợ lý kiểm duyệt soát, rồi đưa Anh/Chị xem. Anh/Chị nói OK là xong.
+4. Kỹ năng mới nằm trong mục "Kỹ năng riêng của Anh/Chị" ở `SO_KY_NANG.md`, kèm câu để gọi.
+5. Sau này muốn đổi, gõ "Sửa quy trình ...: ..." (bản cũ được sao lưu). Muốn có hẳn một trợ lý cho việc đó, gõ "Tạo trợ lý riêng cho ...".
+
+Kỹ năng Anh/Chị tạo chỉ làm bản nháp, không tự gửi, đăng hay chi tiền. Mỗi kỹ năng nên chỉ làm một việc rõ ràng.
 
 ## 5. Khi trợ lý làm chưa đúng ý
 - Nói thẳng chỗ chưa đúng: "ngắn hơn", "giọng trẻ hơn", "bỏ câu cuối".

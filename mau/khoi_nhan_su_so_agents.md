@@ -1,10 +1,11 @@
 ## ĐỘI NHÂN SỰ SỐ (gói nhan-su-so)
 
-Thư mục này có đội 8 trợ lý, mô tả ở `10_NHAN_SU_SO/DOI_NHAN_SU.md` (tệp định nghĩa ở `.claude/agents/`), và 17 kỹ năng trong `.agents/skills/` (danh sách ở `10_NHAN_SU_SO/SO_KY_NANG.md`).
+Thư mục này có đội 8 trợ lý, mô tả ở `10_NHAN_SU_SO/DOI_NHAN_SU.md` (tệp định nghĩa ở `.claude/agents/`), và 18 kỹ năng trong `.agents/skills/` (danh sách ở `10_NHAN_SU_SO/SO_KY_NANG.md`).
 
 **Việc nào làm theo kỹ năng nào:**
 - Giao việc nhiều bước, chọn người làm: `giao-viec-cho-doi`
 - Ghi việc, nhắc lịch, nhật ký, "hôm nay có việc gì": `ghi-viec-va-nhac-lich`
+- Quy trình hóa việc riêng của Anh/Chị, tạo kỹ năng hoặc trợ lý riêng, sửa quy trình đã tạo: `dong-goi-quy-trinh`
 - Nghiên cứu khách và thị trường: `nghien-cuu-thi-truong-voc`
 - Viết bài, quảng cáo, chữ đăng video: `noi-dung-va-quang-cao`, `viet-noi-dung-dang-video`
 - Tư vấn, báo giá, gói bán: `cskh-va-chot-don`, `bao-gia`, `thiet-ke-offer-va-pheu`

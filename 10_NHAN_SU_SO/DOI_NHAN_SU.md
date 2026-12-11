@@ -1,6 +1,6 @@
 # ĐỘI NHÂN SỰ SỐ
 
-Đội có 8 trợ lý, nằm trong `.claude/agents/`. Anh/Chị không cần nhớ tên: cứ nói việc bằng lời thường, trợ lý điều phối sẽ chọn người làm. Muốn chỉ định thẳng thì gọi tên gọi trong bảng.
+Đội có 8 trợ lý của gói, nằm trong `.claude/agents/`. Anh/Chị không cần nhớ tên: cứ nói việc bằng lời thường, trợ lý điều phối sẽ chọn người làm. Muốn chỉ định thẳng thì gọi tên gọi trong bảng.
 
 | Trợ lý | Tên gọi | Làm gì | Câu gọi mẫu |
 | :-- | :-- | :-- | :-- |
@@ -19,3 +19,5 @@
 - Thiếu thông tin thì hỏi Anh/Chị, không bịa.
 - Không tự gửi, không tự đăng, không tự chi tiền. Việc ra ngoài chỉ là bản nháp.
 - Kết quả lưu tại `10_NHAN_SU_SO/ket-qua/yyyy-mm-dd_<tên-việc>.md` và đều được trợ lý kiểm duyệt soát trước khi đưa Anh/Chị.
+
+Trợ lý riêng của Anh/Chị (nếu có) nằm ở mục "Trợ lý riêng của Anh/Chị" cuối tệp này; muốn tạo thì nói "Tạo trợ lý riêng cho việc ...".

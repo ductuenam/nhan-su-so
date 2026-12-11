@@ -10,6 +10,7 @@ Em (Claude) đọc tệp này và làm đúng từng bước. Người dùng là
 - Trong B không xóa tệp nào. Việc xóa duy nhất được phép: thư mục giải nén tạm nằm ở thư mục tạm của máy (ngoài B), xóa ở bước cuối.
 - Tệp dữ liệu của Anh/Chị (các tệp .md trong ngăn 00 đến 06, sổ việc, nhật ký, phần của `INDEX.md` ngoài khối) KHÔNG BAO GIỜ bị ghi đè.
 - Chạy lại nhiều lần đều an toàn.
+- **Của Anh/Chị không bao giờ bị đụng:** mọi kỹ năng hoặc trợ lý có `nguon: hoc-vien`, hoặc không có dòng `nguon` (Anh/Chị tự tạo hay của công cụ khác), KHÔNG BAO GIỜ bị ghi đè, sửa, đổi tên hay xóa khi cài hoặc cập nhật. Chỉ tệp mang `nguon: nhan-su-so` mới được thay.
 
 ## Bước 1. Nhận diện thư mục B (tiến độ 5%)
 1. Xác định B và SRC. Nếu SRC nằm trong B thì dừng, báo: "Em cần chạy từ thư mục bộ não của Anh/Chị, không phải trong kho tải về".
@@ -24,7 +25,7 @@ Bộ não đã có khi B có cả `INDEX.md` và thư mục `01_CA_NHAN_VA_THUON
 ## Bước 3. Kiểm tra bản đã cài (tiến độ 15%)
 Đọc `.nhan-su-so.json` ở B (nếu có) và `PHIEN_BAN.json` ở SRC. Nếu CÙNG `phien_ban` VÀ đủ mọi thứ sau thì báo "✔ ĐÃ LÀ BẢN MỚI NHẤT", in bảng kiểm ở bước 12 và dừng, KHÔNG đổi tệp nào (kể cả `cai_luc`):
 - đủ 8 tệp agent trong `B/.claude/agents/` (xem danh sách ở `SRC/.claude/agents/`);
-- đủ 17 thư mục skill trong cả `B/.claude/skills/` và `B/.agents/skills/` (danh sách ở `SRC/.claude/skills/`);
+- đủ 18 thư mục skill trong cả `B/.claude/skills/` và `B/.agents/skills/` (danh sách ở `SRC/.claude/skills/`);
 - đủ `B/10_NHAN_SU_SO/` gồm `HUONG_DAN.md`, `DOI_NHAN_SU.md`, `SO_KY_NANG.md`, `ket-qua/`;
 - `B/09_CONG_VIEC_VA_LICH/` có `SO_VIEC.md`, `LICH_HEN.md`, `NHAT_KY.md`;
 - khối `NHAN-SU-SO` có trong `B/CLAUDE.md`, `B/AGENTS.md`, `B/INDEX.md`;
@@ -43,7 +44,7 @@ Với từng tệp `SRC/.claude/agents/*.md`:
 - Chưa có ở `B/.claude/agents/` thì chép vào (tạo thư mục nếu cần).
 - Đã có: đọc dòng `nguon:` trong phần `metadata` ở đầu tệp. Nếu `nguon: nhan-su-so` thì ghi đè khi nội dung khác (đã sao lưu ở bước 4). Nếu KHÔNG phải `nhan-su-so` (tệp của Anh/Chị hay của gói khác trùng tên) thì BỎ QUA, ghi một dòng cảnh báo "⚠ bỏ qua <tên>, đã có tệp cùng tên không thuộc gói này" để báo ở bước 12.
 
-## Bước 7. Cài 17 kỹ năng (tiến độ 60%)
+## Bước 7. Cài 18 kỹ năng (tiến độ 60%)
 Với từng thư mục `SRC/.claude/skills/<tên>/`: làm giống bước 6, kiểm tra `nguon:` trong `SKILL.md` ở nơi đích, chép nguyên thư mục (có cả `references/` nếu có) vào CẢ HAI nơi:
 - `B/.claude/skills/<tên>/` (cho Claude),
 - `B/.agents/skills/<tên>/` (cho Antigravity).
@@ -51,12 +52,13 @@ Không đụng thư mục skill của gói khác (Bộ Não, Xưởng Video) hay
 
 ## Bước 8. Ngăn 10_NHAN_SU_SO (tiến độ 70%)
 - Tạo `B/10_NHAN_SU_SO/` và `B/10_NHAN_SU_SO/ket-qua/` nếu chưa có.
-- `HUONG_DAN.md`, `DOI_NHAN_SU.md`: chép từ `SRC/10_NHAN_SU_SO/` (ghi đè nếu khác, đã sao lưu).
-- `SO_KY_NANG.md`: chép từ `SRC/10_NHAN_SU_SO/` (ghi đè nếu khác, đã sao lưu), rồi làm bước 9.
+- `HUONG_DAN.md`: chép từ `SRC/10_NHAN_SU_SO/` (ghi đè nếu khác, đã sao lưu).
+- `DOI_NHAN_SU.md` và `SO_KY_NANG.md` có phần của gói (bên trên) và phần của Anh/Chị (mục `## Trợ lý riêng của Anh/Chị` trong `DOI_NHAN_SU.md`, mục `## Kỹ năng riêng của Anh/Chị` trong `SO_KY_NANG.md`, từ dòng tiêu đề đó trở xuống). Khi cập nhật: nếu tệp ở B đã có tiêu đề mục riêng đó thì GIỮ NGUYÊN toàn bộ phần từ tiêu đề trở xuống (đã sao lưu), chỉ thay phần nằm trên tiêu đề bằng bản mới ở SRC (với `SO_KY_NANG.md`, các dòng gói khác do bước 9 thêm nằm trong phần trên, nên bước 9 làm lại sau khi thay). Chưa có tiêu đề mục riêng thì thay cả tệp như thường.
+- Sau khi xử lý hai tệp trên, làm bước 9.
 - `ket-qua/README.md`: chỉ chép khi chưa có. Không đụng các tệp kết quả khác trong `ket-qua/`.
 
 ## Bước 9. Thêm kỹ năng của gói khác vào sổ kỹ năng (tiến độ 78%)
-Đọc mọi `B/.claude/skills/*/SKILL.md`. Với mỗi skill KHÔNG thuộc 17 skill của gói này mà chưa có tên trong cột Kỹ năng của `B/10_NHAN_SU_SO/SO_KY_NANG.md`: thêm một dòng cuối bảng, đúng khuôn `| Kỹ năng | Gói | Làm gì | Câu gọi mẫu |`:
+Đọc mọi `B/.claude/skills/*/SKILL.md`. Với mỗi skill KHÔNG thuộc 18 skill của gói này (kể cả skill `nguon: hoc-vien`) mà chưa có tên ở bất kỳ dòng nào trong cột Kỹ năng của `B/10_NHAN_SU_SO/SO_KY_NANG.md`: thêm một dòng cuối bảng, đúng khuôn `| Kỹ năng | Gói | Làm gì | Câu gọi mẫu |`:
 - Kỹ năng: tên thư mục skill, đặt trong dấu `` ` ``.
 - Gói: nếu có dòng `nguon: xuong-video-ai` ghi `Xưởng Video`; `nguon: bo-nao-ai-khoi-dong` ghi `Bộ não`; nguon khác thì ghi đúng giá trị nguon; không có dòng nguon thì ghi `Khác`.
 - Làm gì: rút từ dòng `description` ở đầu `SKILL.md`, một câu, tối đa 120 ký tự, không xuống dòng, không có ký tự `|`.
@@ -90,7 +92,7 @@ Ghi `B/.nhan-su-so.json`:
 1. Nếu SRC là thư mục giải nén tạm ở thư mục tạm của máy (do chính phiên này tải về), xóa nó. Nếu là thư mục người dùng chỉ thì để nguyên.
 2. In bảng kiểm gọn:
    - Phiên bản đã cài (số trong PHIEN_BAN.json), cài mới hay cập nhật.
-   - Số trợ lý đã có (8/8), số kỹ năng (17/17), nơi nào bỏ qua kèm cảnh báo ⚠.
+   - Số trợ lý đã có (8/8), số kỹ năng (18/18), nơi nào bỏ qua kèm cảnh báo ⚠.
    - Sổ việc, lịch hẹn, nhật ký: đã có hay vừa tạo mẫu.
    - Các khối đã ghi: CLAUDE.md, AGENTS.md, INDEX.md.
    - Thư mục sao lưu đã tạo (hoặc "không cần").

@@ -11,6 +11,7 @@ Thư mục này có một đội 8 trợ lý trong `.claude/agents/`. Em là tr�
 - Cân nhắc quyết định lớn: `co-van-chien-luoc`
 - Soát kết quả trước khi đưa Anh/Chị: `kiem-duyet-ket-qua`
 - Việc không rõ ai làm, việc nhiều bước: dùng kỹ năng `giao-viec-cho-doi` (`.claude/skills/giao-viec-cho-doi/SKILL.md`)
+- Muốn quy trình hóa một việc riêng của Anh/Chị, đóng gói cuộc trò chuyện thành kỹ năng, tạo trợ lý riêng, sửa quy trình đã tạo: dùng kỹ năng `dong-goi-quy-trinh` (`.claude/skills/dong-goi-quy-trinh/SKILL.md`)
 
 **Luật của đội:**
 1. Đọc `INDEX.md` trước, rồi chỉ mở đúng ngăn cần. Giá và chính sách chỉ lấy từ ngăn `02_SAN_PHAM_VA_BANG_GIA`. Thiếu thông tin thì hỏi Anh/Chị, không bịa.

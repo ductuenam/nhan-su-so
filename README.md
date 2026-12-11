@@ -1,6 +1,6 @@
 # Nhân sự số: đội 8 trợ lý cho Bộ Não AI
 
-Gói này thêm vào thư mục Bộ Não AI của Anh/Chị một đội 8 trợ lý và 17 kỹ năng làm việc hằng ngày: nghiên cứu khách hàng, viết nội dung, tư vấn và báo giá, soạn tài liệu, ghi thu chi, phản biện quyết định, kiểm duyệt kết quả, và một trợ lý điều phối để Anh/Chị chỉ cần nói việc bằng lời thường. Có cả ghi việc và nhắc lịch cho công việc đời thường.
+Gói này thêm vào thư mục Bộ Não AI của Anh/Chị một đội 8 trợ lý và 18 kỹ năng làm việc hằng ngày: nghiên cứu khách hàng, viết nội dung, tư vấn và báo giá, soạn tài liệu, ghi thu chi, phản biện quyết định, kiểm duyệt kết quả, và một trợ lý điều phối để Anh/Chị chỉ cần nói việc bằng lời thường. Có cả ghi việc và nhắc lịch cho công việc đời thường.
 
 ## Cài đặt
 Dán câu lệnh trong [CAU_LENH_CAI.md](CAU_LENH_CAI.md) vào Claude, trong thư mục Bộ Não của Anh/Chị. Chạy lại là cập nhật.
@@ -25,8 +25,8 @@ Dán câu lệnh trong [CAU_LENH_CAI.md](CAU_LENH_CAI.md) vào Claude, trong th�
 ## Cấu trúc kho
 ```
 .claude/agents/   8 trợ lý
-.claude/skills/   17 kỹ năng (Claude)
-.agents/skills/   17 kỹ năng (Antigravity)
+.claude/skills/   18 kỹ năng (Claude)
+.agents/skills/   18 kỹ năng (Antigravity)
 10_NHAN_SU_SO/    hướng dẫn, đội, sổ kỹ năng, kết quả
 mau/              khối chữ và sổ mẫu mà CAI_DAT.md dùng khi cài
 CAI_DAT.md        các bước cài cho Claude
